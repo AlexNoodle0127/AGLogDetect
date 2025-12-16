@@ -1,0 +1,9 @@
+Dec 11 10:23:11 ubuntu sshd[1234]: Failed password for root from 192.168.1.50 port 54432 ssh2
+Dec 11 10:23:12 ubuntu sshd[1234]: Failed password for root from 192.168.1.50 port 54433 ssh2
+Dec 11 10:23:14 ubuntu sshd[1234]: Failed password for root from 192.168.1.50 port 54434 ssh2
+Dec 11 10:23:15 ubuntu sshd[1234]: Failed password for root from 192.168.1.50 port 54435 ssh2
+Dec 11 10:23:17 ubuntu sshd[1234]: Failed password for root from 192.168.1.50 port 54436 ssh2
+
+Dec 11 11:03:12 ubuntu sshd[2233]: Failed password for invalid user admin from 10.0.0.25 port 63312 ssh2
+Dec 11 11:03:15 ubuntu sshd[2233]: Failed password for invalid user admin from 10.0.0.25 port 63314 ssh2
+Dec 11 11:03:18 ubuntu sshd[2233]: Failed password for invalid user admin from 10.0.0.25 port 63319 ssh2

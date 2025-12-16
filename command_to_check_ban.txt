@@ -1,0 +1,16 @@
+For Linux:
+
+sudo iptables -L INPUT -n -v --line-numbers 
+
+
+you can also ping it to see if it actually got banned as it will drop silently
+
+
+MacOS:
+
+sudo pfctl -sr
+
+
+Windows:
+
+netsh advfirewall firewall show rule name=all to list all rules
